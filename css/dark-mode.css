@@ -1,0 +1,156 @@
+/* Dark Mode Variables */
+[data-theme="dark"] {
+    --dark: #f8fafc;
+    --light: #0f172a;
+    --gray: #94a3b8;
+    --gray-light: #1e293b;
+}
+
+/* Dark Mode Specific Styles */
+[data-theme="dark"] body {
+    background-color: var(--light);
+    color: var(--dark);
+}
+
+[data-theme="dark"] .about,
+[data-theme="dark"] .projects,
+[data-theme="dark"] .skill-category,
+[data-theme="dark"] .education,
+[data-theme="dark"] .experience,
+[data-theme="dark"] .contact-form,
+[data-theme="dark"] .info-box,
+[data-theme="dark"] .project-card {
+    background-color: #1e293b;
+    color: var(--dark);
+}
+
+[data-theme="dark"] .expertise {
+    background: linear-gradient(135deg, #0f172a, #1e293b, #334155);
+}
+
+[data-theme="dark"] .project-features,
+[data-theme="dark"] .project-tech-stack {
+    background-color: #334155;
+}
+
+[data-theme="dark"] .project-tech span,
+[data-theme="dark"] .skill-tag {
+    background-color: #475569;
+    color: #e2e8f0;
+}
+
+[data-theme="dark"] .theme-text {
+    color: var(--dark);
+}
+
+[data-theme="dark"] nav {
+    background: rgba(30, 41, 59, 0.95);
+}
+
+[data-theme="dark"] .menu a {
+    color: var(--dark);
+}
+
+[data-theme="dark"] footer {
+    background: #0f172a;
+}
+
+[data-theme="dark"] .media-icons a {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--dark);
+}
+
+/* Fix for Education/Experience Headings in Dark Mode */
+[data-theme="dark"] .education h3,
+[data-theme="dark"] .experience h3 {
+    color: var(--primary) !important;
+}
+
+[data-theme="dark"] .timeline-content h4 {
+    color: var(--dark) !important;
+}
+
+[data-theme="dark"] .timeline-content p {
+    color: #cbd5e1 !important;
+}
+
+/* Dark Mode Styles for Mobile Menu */
+[data-theme="dark"] .menu {
+    background: #1e293b !important;
+}
+
+[data-theme="dark"] .menu a {
+    color: #f8fafc !important;
+}
+
+[data-theme="dark"] .menu a:hover,
+[data-theme="dark"] .menu a.active {
+    color: #a78bfa !important;
+}
+
+[data-theme="dark"] .cancel-btn {
+    color: #f8fafc !important;
+}
+
+[data-theme="dark"] .cancel-btn:hover {
+    color: #a78bfa !important;
+}
+
+[data-theme="dark"] .mobile-dark-toggle {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="dark"] .mobile-dark-toggle .theme-text {
+    color: #f8fafc !important;
+}
+
+/* Nuclear option - force all text to be visible in dark mode */
+[data-theme="dark"] .timeline-content * {
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .timeline-content h4.degree-title {
+    color: #a78bfa !important;
+    font-weight: 700;
+}
+
+[data-theme="dark"] .timeline-content p:first-of-type {
+    color: #cbd5e1 !important;
+}
+
+[data-theme="dark"] .timeline-content p:last-of-type {
+    color: #94a3b8 !important;
+}
+
+/* Timeline dark mode fixes */
+[data-theme="dark"] .timeline::before {
+    background: linear-gradient(180deg, #a78bfa, #8b5cf6);
+}
+
+[data-theme="dark"] .timeline-item::before {
+    background: #a78bfa;
+    border: 2px solid #1e293b;
+}
+
+/* Dark mode for form elements */
+[data-theme="dark"] .input-box input,
+[data-theme="dark"] .input-box textarea {
+    background: #334155;
+    border-color: #475569;
+    color: #f8fafc;
+}
+
+[data-theme="dark"] .input-box input:focus,
+[data-theme="dark"] .input-box textarea:focus {
+    border-color: #a78bfa;
+    box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.1);
+}
+
+/* Dark mode for skill bars */
+[data-theme="dark"] .skill-bar {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="dark"] .skill-level {
+    background: linear-gradient(90deg, #a78bfa, #8b5cf6);
+}
